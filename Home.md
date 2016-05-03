@@ -15,7 +15,9 @@ This project allows you to use just about any social network to post private mes
 By using PSM you are essentially creating a social network layer between the user and a social network that makes it possible to add additional features to your own social network client without waiting for Facebook, etc... to create these features.  This is possible by how PSM integrates with a social network and stores the unsupported feature data on your own server, yet it is still visible in the regular flow of the social network.
 
 ## Using PSM Facebook Client With PSM Server
-When posting an update/photo/check-in, the PSM Facebook client asks the user for two updates, one for Facebook and one for PSM.  When you post the message with the PSM Facebook Client you post the first update to Facebook and retain the second update on a PSM Server.  When the user views the wall, they will see two updates, the one from Facebook and the one from the PSM Server.  It doesn't have to be an update, it can be a photo, audio file, message, location, etc... just about anything, even if Facebook doesn't support it.
+When posting an update/photo/check-in, the PSM Facebook client asks the user for two updates, one for Facebook and one for PSM.  When you post the message with the PSM Facebook Client you post the first update to Facebook and retain the second update on a PSM Server.  When the user views the wall, they will see two updates, the one from Facebook and the one from the PSM Server.  It doesn't have to be an update, it can be a photo, audio file, message, location, etc... just about anything, even if Facebook doesn't support it. 
+
+An example PSM Facebook Client can be found at: [[https://github.com/psmessaging/psm-android]]
 
 ## Keeping Your Post Private From Social Networks
 PSM will keep your data private from a social network by withholding it from ever being posted on a social network itself, it is retained on the PSM Server to be viewed later by the PSM Client.  But it is kept within the normal social network flow.
