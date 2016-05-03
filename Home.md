@@ -1,6 +1,13 @@
 
 # Welcome to Private Social Messaging Server Project
 
+1. [Overview](#overview)
+2. [A Layer On Top of a Social Network](#a-layer-on-top-of-a-social-network)
+3. [Using PSM Facebook Client With PSM Server](#using-psm-facebook-client-with-psm-server)
+4. [Keeping Your Post Private From Social Networks](#keeping-your-post-private-from-social-networks)
+5. [Having More Than One Check-in Location](#having-more-than-one-check-in-location)
+6. [Other Uses](#other-uses)
+
 ## Overview
 This project allows you to use just about any social network to post private messages among your regular social network posts.  Such as posting a message on your Facebook wall that actually is two different messages.  You post one message to Facebook while you post another message to the PSM Server.  As you browse your Facebook wall, using a PSM Client, you can see both messages.  One message resides on Facebook while the other resides on your own server, keeping the message private to Facebook entirely and available only to those who use a PSM Client.
 
